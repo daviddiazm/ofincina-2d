@@ -1,3 +1,10 @@
+MultiplayerSpawner
+server_manager
+LineEdit
+Button
+VBoxContainer
+BoxContainer
+Control
 Node
 CollisionShape2D
 Camera2D
